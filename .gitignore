@@ -1,6 +1,37 @@
-.Rproj.user
+# Ambiente R
 .Rhistory
+.Rapp.history
 .RData
-.httr-oauth
+.Ruserdata
+*.Rproj
+.Rproj.user/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
-.quarto
+
+# Shiny
+rsconnect/
+shinyapps.io/
+
+# Dados sensíveis
+.env
+secrets/
+
+# Sistema
+node_modules/
+yarn.lock
+package-lock.json
+
+# Cache
+.cache/
+*.cache
+
+# Compilação
+src/*.o
+src/*.so
+src/*.dll

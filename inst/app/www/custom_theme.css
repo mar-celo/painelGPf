@@ -1,0 +1,116 @@
+/* ============================================================================
+   PAINEL GP FEDERAL - Tema Customizado (Observatório de Pessoal)
+   ============================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&display=swap');
+
+:root {
+  /* Paleta Primária ODP */
+  --cor-azul: #0000AA;
+  --cor-laranja: #FF7800;
+  --cor-verde: #00A100;
+  
+  /* Paleta Complementar */
+  --cor-azul-escuro: #00006E;
+  --cor-azul-claro: #4546F0;
+  --cor-amarelo: #FFCE08;
+  --cor-rosa: #EE3A79;
+  
+  /* Neutros */
+  --cor-cinza: #555555;
+  --cor-cinza-claro: #EDEDED;
+  --cor-branco: #FFFFFF;
+  
+  /* Tipografia */
+  --fonte-titulo: 'Albert Sans', sans-serif;
+  --fonte-corpo: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte-corpo);
+  color: var(--cor-cinza);
+  background-color: #F0F0FF;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-azul);
+  font-weight: 700;
+}
+
+.navbar {
+  background-color: var(--cor-azul) !important;
+  padding: 12px 24px;
+}
+
+.navbar-brand {
+  font-family: var(--fonte-titulo);
+  font-size: 18px;
+  color: white !important;
+}
+
+.btn-primary {
+  background-color: var(--cor-azul);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--cor-azul-escuro);
+}
+
+.btn-success {
+  background-color: var(--cor-verde);
+  border: none;
+}
+
+.btn-warning {
+  background-color: var(--cor-laranja);
+  border: none;
+}
+
+.card, .panel {
+  border: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.card-header, .panel-heading {
+  background-color: var(--cor-azul);
+  color: white;
+  border-bottom: 2px solid var(--cor-laranja);
+}
+
+.nav-tabs > li.active > a {
+  border-color: var(--cor-azul);
+  color: var(--cor-azul);
+  font-weight: 700;
+}
+
+table th {
+  background-color: #F0F0FF;
+  color: var(--cor-azul);
+  font-weight: 700;
+  border-color: var(--cor-cinza-claro);
+}
+
+.badge-primary {
+  background-color: var(--cor-azul);
+}
+
+.badge-success {
+  background-color: var(--cor-verde);
+}
+
+.badge-warning {
+  background-color: var(--cor-laranja);
+}
+
+.text-primary { color: var(--cor-azul) !important; }
+.text-success { color: var(--cor-verde) !important; }
+.text-warning { color: var(--cor-laranja) !important; }
